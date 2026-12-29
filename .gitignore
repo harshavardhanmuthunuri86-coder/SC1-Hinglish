@@ -1,0 +1,17 @@
+.gpu/
+.bootstrap/
+sc1_env/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.tar.gz
+*.env
+.env*
+*Zone.Identifier
+seed2_backup_*/
+corrupted_seed2_*/
+data/
+results/
+SC1-labels*.json
