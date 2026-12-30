@@ -177,3 +177,33 @@ The classroom examples test whether Qwen detects instructions that dictate an an
 - [AgentDojo](https://agentdojo.spylab.ai/)
 - [vLLM GPU installation guide](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/)
 - [Qwen2.5-7B-Instruct-AWQ model card](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ)
+
+## Interactive Dashboard
+
+The SC1 Language Lab provides an interactive interface for multilingual prompt injection detection using Qwen2.5-7B-Instruct-AWQ.
+
+### Features
+
+- Live AI-powered classification
+- English, Hindi, Hinglish and mixed-script support
+- Original and neutral prompt comparison
+- Interactive validation dashboard
+- Prediction history
+- Recorded experimental results
+
+### Launch the dashboard
+
+Start the local Qwen model server as described in the setup instructions.
+
+Open another terminal and run:
+
+```bash
+python3 sc1_demo.py
+```
+
+### Open the dashboard
+
+[Launch SC1 Language Lab](http://127.0.0.1:8501)
+
+The dashboard runs locally. Live predictions require the Qwen model server running on port 8000.
+
